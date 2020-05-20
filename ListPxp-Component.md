@@ -1,4 +1,3 @@
-# ListPxp React 
 This is a component that allows you to view data in a custom list.
 
 ***Documentation constantly updated.***
