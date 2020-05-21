@@ -64,3 +64,5 @@ This will generate a build folder, you can copy now to server application folder
 `firewall-cmd --reload`
 
 ### * Congratulations!!! you should have your pxp-ui production environment running 
+
+@todo keep server running on background and on server restart
