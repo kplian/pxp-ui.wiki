@@ -32,8 +32,8 @@ The new file you create will have this content:
  ServerName www.example.kplian.com 
  ServerAlias example.kplian.com 
  ProxyRequests On
- ProxyPass / http://localhost:3000
- ProxyPassReverse / http://localhost:3000
+ ProxyPass / http://localhost:3000/
+ ProxyPassReverse / http://localhost:3000/
 </VirtualHost>
 ```
 
