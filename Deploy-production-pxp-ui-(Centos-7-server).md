@@ -47,10 +47,6 @@ app.listen(3000, () => {
 ```
 You can remove comments in previous code
 
-### * In your local machine application you can run command to generate build:
-
-`yarn build`
-
 ### * In your local machine application ensure that env.production file is correctly configured:
 
 ```javascript
@@ -64,6 +60,11 @@ REACT_APP_PROTOCOL=http
 
 You can see more about environment variables in pxp-ui here:
 
+### * In your local machine application you can run command to generate build:
+
+`yarn build`
+
+This will create or update build folder, which must be copied to server root application folder
 
 ### * Run server:
 
@@ -78,4 +79,3 @@ You can see more about environment variables in pxp-ui here:
 ### * Congratulations!!! you should have your pxp-ui production environment running 
 
 @todo keep server running on background and on server restart
-@todo manage environment variables
