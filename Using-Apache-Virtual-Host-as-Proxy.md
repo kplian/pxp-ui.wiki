@@ -64,4 +64,4 @@ IncludeOptional sites-enabled/*.conf
 
 `systemctl restart httpd`
 
-### * Congratulations!!! you should be able to acces to your pxp-ui application via http://example.kplian.com
+### * Congratulations!!! you should be able to acces to your pxp-ui application through http://example.kplian.com
