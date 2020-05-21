@@ -51,7 +51,19 @@ You can remove comments in previous code
 
 `yarn build`
 
-This will generate a build folder, you can copy now to server application folder
+### * In your local machine application ensure that env.production file is correctly configured:
+
+```javascript
+REACT_APP_URL_LOGO=https://react-material-kit.devias.io/static/logo.svg
+REACT_APP_HOST=amazon.kplian.com
+REACT_APP_BASE_URL=lib/rest
+REACT_APP_MODE=cors
+REACT_APP_PORT=80
+REACT_APP_PROTOCOL=http
+```
+
+You can see more about environment variables in pxp-ui here:
+
 
 ### * Run server:
 
