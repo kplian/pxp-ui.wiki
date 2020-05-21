@@ -88,7 +88,7 @@ Generate systemctl scripts for centos:
 
 Add script to pm2
 
-`pm2 start /usr/share/nginx/html/test.js`
+`pm2 start /var/www/html/pxp-ui/server.js`
 
 Save configuration with:
 
@@ -96,9 +96,9 @@ Save configuration with:
 
 You can start, stop and restart application with:
 
-`pm2 stop test`
-`pm2 start test`
-`pm2 restart test`
+`pm2 stop server`
+`pm2 start server`
+`pm2 restart server`
 
 You can enable, disable, start, stop and status pm2 with:
 
