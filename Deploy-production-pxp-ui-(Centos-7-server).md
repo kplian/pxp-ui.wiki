@@ -1,0 +1,66 @@
+These are the steps you need to follow to deploy a pxp-ui application in a centos 7 server:
+
+### * Install node
+
+`sudo su`
+
+`curl -sL https://rpm.nodesource.com/setup_12.x | sudo bash -`
+
+`yum clean all && sudo yum makecache fast`
+
+`sudo yum install -y gcc-c++ make`
+
+`yum install -y nodejs`
+
+### * Test node is correctly installed
+
+`node -v`
+
+### * Install yarn
+
+`npm install -g yarn`
+
+### * Create a folder for your application
+
+`mkdir /var/www/html/pxp-ui`
+
+### * Inside your application folder add express
+
+`yarn add express`
+
+### * Inside your application folder create a file server.js with this content:
+
+```javascript
+const express = require('express');
+const path = require('path'); // this is to use path.join method
+const app = express(); // create express app
+const publicPath = path.join(__dirname,'build'); // our publich path is current dir / public
+app.use(express.static(publicPath)); // let's redirect content to public path
+
+app.get('*', (req, res) => {
+    res.sendFile(path.join(publicPath, 'index.html'));
+}); // this is for react router work, if route is nto handled by server it'll redirect to index.html
+
+app.listen(3000, () => {
+    console.log('server is up');
+}); //here specify port to run server
+```
+You can remove comments in previous code
+
+### * In your local machine application you can run command to generate build:
+
+`yarn build`
+
+This will generate a build folder, you can copy now to server application folder
+
+### * Run server:
+
+`node server.js`
+
+### * Ensure your server allows port 3000(it can change according to your server.js file) connections:
+
+`firewall-cmd --permanent --add-port=3000/tcp`
+
+`firewall-cmd --reload`
+
+### * Congratulations!!! you should have your pxp-ui production environment running 
