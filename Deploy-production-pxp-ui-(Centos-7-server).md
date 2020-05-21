@@ -76,6 +76,36 @@ This will create or update build folder, which must be copied to server root app
 
 `firewall-cmd --reload`
 
-### * Congratulations!!! you should have your pxp-ui production environment running 
+### * Keeping your node process alive with pm2
 
-@todo keep server running on background and on server restart
+Install pm2:
+
+`npm install pm2 -g`
+
+Generate systemctl scripts for centos:
+
+`pm2 startup centos`
+
+Add script to pm2
+
+`pm2 start /usr/share/nginx/html/test.js`
+
+Save configuration with:
+
+`pm2 save`
+
+You can start, stop and restart application with:
+
+`pm2 stop test`
+`pm2 start test`
+`pm2 restart test`
+
+You can enable, disable, start, stop and status pm2 with:
+
+`systemctl status pm2-root`
+
+You can list your applications with:
+
+`pm2 list`
+
+### * Congratulations!!! you should have your pxp-ui production environment running 
