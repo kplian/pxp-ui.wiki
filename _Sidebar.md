@@ -1,5 +1,5 @@
 ### Menu
-* [Install][home]
+* [Pxp-ui][home]
   * [pxp-ui for web page][home]
   * [pxp-ui for pxp application][home]
   * [pxp-ui for custom application][home]
