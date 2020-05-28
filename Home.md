@@ -1,1 +1,50 @@
-Welcome to the pxp-ui wiki!
+To install pxp-ui you need to follow theses steps:
+
+* Go to https://nodejs.org/ and install node (usually download recommended version)
+
+* Check node version (in console)
+
+    `node -v`
+
+* Check npm version (in console)
+
+   `npm -v`
+
+* You can use npm to manage the application or install yarn if you prefer it:
+
+   `npm install yarn --global`
+
+* Once you are ready you can download pxp-ui repo
+
+    `git clone https://github.com/kplian/pxp-ui.git`
+
+* In pxp-ui folder install application
+   
+    `yarn install`
+
+* Once application is installed you can create configuration files (inside your root project folder): .env, src/config.js and src/index.js. These files can be created as copy of sample files env.sample, src/config.sample.js and src/index.sample.js
+
+* If its the case that you have a pxp back-end, you can only modify back-end information data in .env and you'll be ready to go:
+
+```javascript
+REACT_APP_URL_LOGO=https://react-material-kit.devias.io/static/logo.svg
+REACT_APP_HOST=amazon.kplian.com
+REACT_APP_BASE_URL=lib/rest
+REACT_APP_MODE=cors
+REACT_APP_PORT=80
+REACT_APP_PROTOCOL=http
+```
+
+* After config is ready you can start the application with:
+   
+    `yarn start`
+
+* Usually your apllication will be hosted in http://localhost:3000/
+
+If you need special configurations you can see  these pages:
+
+
+
+  
+  
+
