@@ -1,3 +1,9 @@
+## PXP-UI
+
+This is the new front end for PXP framework, it's completely developed with React's Material UI library. You can use to develop PXP applications, web and mobile custom applications and even web pages if you need to use some of our components 
+
+
+## Installation
 To install pxp-ui you need to follow theses steps:
 
 * Go to https://nodejs.org/ and install node (usually download recommended version)
