@@ -18,7 +18,7 @@ These are the steps you need to follow to deploy a pxp-ui application in a cento
 
 ### * Install yarn
 
-`npm install -g yarn`
+`yum install -y yarn`
 
 ### * Create a folder for your application
 
