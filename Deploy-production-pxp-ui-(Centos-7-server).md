@@ -88,7 +88,7 @@ Generate systemctl scripts for centos:
 
 Add script to pm2
 
-`pm2 start /var/www/html/pxp-ui/server.js`
+`pm2 start /var/www/html/pxp-ui/server.js --name "pxp-ui"`
 
 Save configuration with:
 
