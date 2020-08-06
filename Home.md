@@ -45,7 +45,15 @@ REACT_APP_PROTOCOL=http
    
     `yarn start`
 
-* Usually your apllication will be hosted in http://localhost:3000/
+* Usually your application will be hosted in http://localhost:3000/
+
+## Creating a new System
+
+If you want to create a new system what you need to do is:
+
+* Create a folder inside src for example src/mysystem
+* Inside your folder you can create your own index.js and config.js files (copy from index.sample and config.sample)
+* 
 
 If you need special configurations you can see  these pages:
 
