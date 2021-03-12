@@ -11,9 +11,11 @@
 * [Deploy][deploy]
   * [Virtual Host with Apache][vhost-apache]
   * [Virtual Host with express][deploy]
+* [How to include a module] [new-module]
 
 [home]: https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui
 [list]: https://github.com/kplian/pxp-ui/wiki/ListPxp-Component
 [wizard]: https://github.com/kplian/pxp-ui/wiki/Wizard-Component
 [deploy]: https://github.com/kplian/pxp-ui/wiki/Deploy-production-pxp-ui-(Centos-7-server)
 [vhost-apache]: https://github.com/kplian/pxp-ui/wiki/Using-Apache-Virtual-Host-as-Proxy
+[new-module]: https://github.com/kplian/pxp-ui/wiki/How-to-include-module
