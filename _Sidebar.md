@@ -11,7 +11,7 @@
 * [Deploy][deploy]
   * [Virtual Host with Apache][vhost-apache]
   * [Virtual Host with express][deploy]
-* [How to include a module] [new-module]
+* [How to include a module][new-module]
 
 [home]: https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui
 [list]: https://github.com/kplian/pxp-ui/wiki/ListPxp-Component
