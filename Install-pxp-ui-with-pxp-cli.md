@@ -1,5 +1,5 @@
 # Install pxp-ui with pxp-cli
-1. have the latest version of pxp-cli available in npm installed globally.
+1. You must have pxp-cli version available in npm installed globally.
 
     https://www.npmjs.com/package/cli-pxp
 
@@ -7,9 +7,9 @@
 
     ``` pxp --newUi <proyect_file> ```
 
-3. The above command will create and install the project dependencies, now set your environment variables (**.env file**) needed to connect your project to a backend, also set the **src / config.tsx** file.
+3. The above command will create and install the project dependencies, now set your environment variables (**.env** file) that it will be necessary to to connect your project to a backend, also set the **src / config.tsx** file.
 
-4. start the project with the command.
+4. Start the project with the command.
    
     ``` yarn start ```
 
@@ -75,9 +75,9 @@
     },
     ];
 ```
-* pass the menu constant as a third parameter to the **configurePxpClient** function at the end of the **src / index.tsx** file, consider the same aspects of the step.
+* Pass the menu constant as a third parameter to the **configurePxpClient** function at the end of the **src / index.tsx** file, consider the same aspects of the step.
 
-* for the right functioning.
+* For the right functioning.
 
 ```
 configurePxpClient(Pxp, renderApp, menu);
