@@ -1,5 +1,5 @@
 ### Menu
-* [Pxp-ui with pxp-cli][Pxp-ui with pxp-cli]
+* [Install and configure pxp-ui][Pxp-ui with pxp-cli]
 * [Pxp-ui][home]
   * [Pxp-ui for web page][home]
   * [Pxp-ui for pxp application][home]
