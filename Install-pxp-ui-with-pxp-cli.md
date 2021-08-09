@@ -1,4 +1,5 @@
-# Install pxp-ui with pxp-cli
+# Install and configure pxp-ui
+
 1. You must have pxp-cli version available in npm installed globally.
 
     https://www.npmjs.com/package/cli-pxp
@@ -7,78 +8,77 @@
 
     ``` pxp --newUi <proyect_file> ```
 
-3. The above command will create and install the project dependencies, now set your environment variables (**.env** file) that it will be necessary to to connect your project to a backend, also set the **src / config.tsx** file.
+3. The above command will create and install the project dependencies, now set your environment variables (**.env file**) that it will be necessary to to connect your project to a backend, also set the **src / config.tsx** file.
 
 4. Start the project with the command.
    
     ``` yarn start ```
 
-![Captura3 1](https://user-images.githubusercontent.com/82528422/126373215-eec2f894-e2f2-481c-abc7-fcf652ed694b.png)
+# Static Main
 
+1. Create a **pages** folder inside the **src** folder of your project.
 
-
-* If you cannot see this view, or you have an error make sure you have empty localstorage data.
-
-5. Depending on its configuration, the application will make a request to bring up the data from its configured menu.
-![Captura7](https://user-images.githubusercontent.com/82528422/126373301-6a0efe0c-0409-4ee5-ab8c-fbcdd86ba0da.PNG)
-
-* In the screenshot, notice that you have an object with the data of a menu item, for this item you have configured the **EXA_FormExample** component, you must have this configuration in your pages.
+2. Inside the new folder **pages** a create a file **index.tsx** and inside the file put the code.
 
 ```
-    import React from 'react';
+import React from 'react';
 
-    const pages: any = {
-    EXA_FormExample: {
-        path: '/example',
-        component: () => <h1>Hello word!</h1>,
-    },
-    };
+const pages: any = {
+  EXA_EXAMPLE: {
+    path: '/example',
+    component: () => <h1>Hello world!</h1>,
+  },
+  EXA_EXAMPLE2: {
+    path: '/example2',
+    component: () => <h1>Welcome to PXP!</h1>,
+  },
+};
 
-    export default pages;
+export default pages;
+
 ```
-
-* Note that in the project page configuration I have an object with the same name from the menu of the **EXA_FormExample** request, this is important to display the menu.
+3. You must put the path of your page from **src/pages/index.tsx**, in the file of **src/config** like this.
 
 ```
-    urlLogin: 'auth/login',
     applicationName: 'ERP KPLIAN',
     privateInitRoute: '/example',
     notFoundRoute: '/login',
 ```
-
-* It is important to bear in mind that within the configuration (**config.tsx**) the **privateInitRoute** parameter, in this case with the value of **'/ example'** must also be present in the configuration of your pages, within a page in the **path** field.
-
-
-
-6. In the file **src / index.tsx** make sure to add the pages configured in the component **PxpUiApp.**
+4. Inside your file **src/index.tsx** you must import the file **pages**.
 
 ```
-    ReactDOM.render(
-        <PxpUiApp pages={pages} i18n={i18n} />,
-        document.getElementById('root'),
-        );
+import pages from './pages';
 ```
-## Extra
-
-* You can also configure a static menu that should have this structure.
+5. Inside the file **src/index.tsx** and inside *PxpUiApp* you must increase pages.
 
 ```
-    const menu: any = [
-    {
-        uiId: 2,
-        code: 'PXPLAN',
-        Text: 'CustomMenu Working',
-        description: 'Language',
-        component: 'EXA_FormExample',
-        type: 'leaf',
-        children: [],
-    },
-    ];
+<PxpUiApp pages={pages} i18n={i18n} />,
 ```
-* Pass the menu constant as a third parameter to the **configurePxpClient** function at the end of the **src / index.tsx** file, consider the same aspects of the step.
+6. Inside **src/index.tsx** you must create the constant menu with the following data to have your menu static.
 
-* For the right functioning.
+```
+const menu: any = [
+  {
+    component: 'EXA_EXAMPLE',
+    text: 'Example',
+    icon: 'user',
+    type: 'leaf',
+  },
+  {
+    component: 'EXA_EXAMPLE2',
+    text: 'Example 2',
+    icon: 'user',
+    type: 'leaf',
+  },
+];
+```
+7. In the file **src/index.tsx** in **configurePxpClient** you must add the menu.
 
 ```
 configurePxpClient(Pxp, renderApp, menu);
+```
+8. You already have the static menu, now you can run the command to start.
+
+```
+yarn install
 ```
