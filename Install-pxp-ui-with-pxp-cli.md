@@ -80,5 +80,5 @@ configurePxpClient(Pxp, renderApp, menu);
 8. You already have the static menu, now you can run the command to start.
 
 ```
-yarn install
+yarn start
 ```
