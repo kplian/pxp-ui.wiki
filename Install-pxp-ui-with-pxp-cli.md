@@ -1,4 +1,4 @@
-# Install and configure pxp-ui
+### Install and configure pxp-ui
 
 1. You must have pxp-cli version available in npm installed globally.
 
@@ -14,7 +14,7 @@
    
     ``` yarn start ```
 
-# Static Main
+### Static Main
 
 1. Create a **pages** folder inside the **src** folder of your project.
 
