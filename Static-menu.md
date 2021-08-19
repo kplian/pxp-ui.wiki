@@ -66,3 +66,13 @@ const menu: any = [
 configurePxpClient(Pxp, renderApp, menu);
 ```
 - With this static menu setting, you can create more static pages.
+
+# Test Login
+
+- You must enter your login, which you have configured, you can see details on this page:
+
+https://github.com/kplian/pxp-nd/wiki/Enable-Authenticacion-Pxp#test
+
+![10](https://user-images.githubusercontent.com/82528422/130073950-14e3227c-3038-4de0-a9dc-a9fcf779f9f6.PNG)
+
+- You can already work on your projects in pxp-ui.
