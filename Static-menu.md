@@ -1,5 +1,3 @@
-# Static menu
-
 You have the configuration of a static menu.
 
 1. In your file `src/pages/index.tsx` you have this configuration for your static menu:
