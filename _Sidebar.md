@@ -1,5 +1,5 @@
 ### Menu
-* [Install and configure pxp-ui][Pxp-ui with pxp-cli]
+* [Install pxp-ui][Pxp-ui]
 * [Pxp-ui][home]
   * [Pxp-ui for web page][home]
   * [Pxp-ui for pxp application][home]
@@ -20,4 +20,4 @@
 [deploy]: https://github.com/kplian/pxp-ui/wiki/Deploy-production-pxp-ui-(Centos-7-server)
 [vhost-apache]: https://github.com/kplian/pxp-ui/wiki/Using-Apache-Virtual-Host-as-Proxy
 [new-module]: https://github.com/kplian/pxp-ui/wiki/How-to-include-module
-[Pxp-ui with pxp-cli]: https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui-with-pxp-cli
+[Pxp-ui]: https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui
