@@ -1,4 +1,4 @@
-# Install and configure
+### Install and configure
 
 To install pxp-ui you need to follow theses steps:
 
