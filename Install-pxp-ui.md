@@ -28,7 +28,7 @@ To install pxp-ui you need to follow theses steps:
 
     ``` pxp --newUi <name of your project> ```
 
-- The above command will create and install the project dependencies, now set your environment variables (`.env file`) that it will be necessary to to connect your project to a backend, also set the `src/config.tsx` file.
+- The above command will create and install the project dependencies, now set your environment variables (`.env file`) that it will be necessary to connect your project to a backend, also set the `src/config.tsx` file.
 
 8. You can configure your environment to connect to a rest port or some additional configuration in the `.env` file.
 
