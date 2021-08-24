@@ -1,5 +1,7 @@
 ### Menu
 * [Install pxp-ui][Pxp-ui]
+* [Static main][Menu]
+* [Dynamic main][Menu-2]
 * [Pxp-ui][home]
   * [Pxp-ui for web page][home]
   * [Pxp-ui for pxp application][home]
@@ -21,3 +23,5 @@
 [vhost-apache]: https://github.com/kplian/pxp-ui/wiki/Using-Apache-Virtual-Host-as-Proxy
 [new-module]: https://github.com/kplian/pxp-ui/wiki/How-to-include-module
 [Pxp-ui]: https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui
+[Menu]: https://github.com/kplian/pxp-ui/wiki/Static-menu
+[Menu-2]: https://github.com/kplian/pxp-ui/wiki/Dynamic-main
