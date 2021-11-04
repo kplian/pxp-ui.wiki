@@ -48,4 +48,10 @@ REACT_APP_PORT=3200
 
     `yarn start`
 
+If I had any errors update these two material packages UI.
+
+`yarn add @material-ui/core`
+
+`yarn add @material-ui/icons`
+
 - You finally have the pxp-ui working properly.
