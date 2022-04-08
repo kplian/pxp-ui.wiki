@@ -48,7 +48,7 @@ REACT_APP_PORT=3200
 
     `yarn start`
 
-If I had any errors update these two material packages UI.
+Update the material-ui libraries if you have any problems installing
 
 `yarn add @material-ui/core`
 
