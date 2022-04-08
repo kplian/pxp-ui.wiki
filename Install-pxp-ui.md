@@ -6,7 +6,7 @@ To install pxp-ui you need to follow theses steps:
 
     https://github.com/kplian/pxp-nd/wiki/Installation-pxp-nd
 
-2. Go to https://nodejs.org/ and install node (usually download recommended version)
+2. Recommended version of node.js starting from version 14 https://nodejs.org/ 
 
 3. Check node version (in console)
 
